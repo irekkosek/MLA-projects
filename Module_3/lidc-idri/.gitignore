@@ -1,0 +1,6 @@
+venv/
+nodules/
+__pycache__/
+d.npy
+.ipynb_checkpoints/
+data/
